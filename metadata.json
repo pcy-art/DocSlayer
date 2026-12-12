@@ -1,0 +1,6 @@
+{
+  "name": "한결 스튜디오",
+  "description": "PDF, HWPX, PPTX 문서를 kordoc으로 마크다운 변환하고 AI 채팅·직접 편집으로 보강한 뒤, HWPX 보고서를 자동 생성하여 rhwp 웹 에디터로 최종 편집하는 워크스페이스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
