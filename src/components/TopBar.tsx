@@ -30,7 +30,7 @@ export function TopBar({
         onClick={() => onSelectStep(1)}
         className="font-editorial text-[17px] font-bold tracking-tight text-[#0F172A] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E3A8A] rounded-sm"
       >
-        한결 스튜디오
+        DocSlayer
       </button>
 
       {/* Zone 2: 4-step single-line pipeline navigation */}
